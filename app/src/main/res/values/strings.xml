@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LinkVault AI</string>
+    <string name="tagline">Save Once. Find Forever.</string>
+    <string name="already_saved">This link is already saved.</string>
+</resources>
